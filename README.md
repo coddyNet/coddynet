@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hello there 👋
 
-<!--
-**coddyNet/coddynet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to **Coddynet Infotech** GitHub! 🚀
+We build scalable web applications and backend systems.
 
-Here are some ideas to get you started:
+* 🌍 Explore more about us: https://coddynet.com
+* 📊 Check out our profile summary: https://profile-summary-for-github.com/user/coddynet
+* 📧 Get in touch: [contact@coddynet.com](mailto:contact@coddynet.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## GitHub Stats
+
+[![Coddynet GitHub Stats](https://github-readme-stats.vercel.app/api?username=coddynet\&show_icons=true\&count_private=true\&hide=prs\&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
